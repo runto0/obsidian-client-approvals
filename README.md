@@ -4,9 +4,11 @@
 
 This free exercise uses four Markdown files, two fictional clients and Obsidian’s built-in Search. No community plugins or sign-up required. [Watch the 33-second walkthrough](https://youtu.be/R9itICnaDeE).
 
+**Already have a vault?** Try [two free follow-ups for unpaid invoices and extra requests](Freelance-workflows.md) in your own daily notes. You can copy the examples straight from GitHub.
+
 ## Try it with Finn and Jo
 
-1. On GitHub, choose **Code → Download ZIP** and extract it. In Obsidian, choose **Open folder as vault** and select the folder containing these four files. Keep the example separate from your own notes.
+1. On GitHub, choose **Code → Download ZIP** and extract it. In Obsidian, choose **Open folder as vault** and select the folder containing Finn.md, Jo.md, Monday.md and README.md. Keep the example separate from your own notes.
 2. Check **Settings → Core plugins → Search**. Open [Finn](Finn.md) in **Reading view**. Expand the search result for Monday to see both tasks.
 3. In [Monday](Monday.md), check **Send first draft**. Reopen Finn. Only **Get cover approval** should remain. Open [Jo](Jo.md) and check that the invoice is still there.
 4. When Finn picks a cover, tick **Get cover approval** in Monday. Uncheck both tasks to start over.
