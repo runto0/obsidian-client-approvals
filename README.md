@@ -2,9 +2,11 @@
 
 **The draft went out. Did the client approve it?** Keep those two tasks separate in your daily note. Before a call, open that client's page to see the unfinished work across your notes.
 
-This free exercise uses four Markdown files, two fictional clients and Obsidian’s built-in Search. No community plugins or sign-up required. [Watch the 33-second walkthrough](https://youtu.be/R9itICnaDeE).
+**Try it in your browser.** [Check off a poster proof for Nina](https://client-vault-practice.grownturnip10.chatgpt.site/?via=github) and see what’s left on her call card. Jo’s logo task stays open. You can copy the client update or download a single Markdown note. No email or checkout. [Use the text version on GitHub](Freelance-workflows.md#3-what-is-still-open-for-nina).
 
-**Already have a vault?** Try [two free follow-ups for unpaid invoices and extra requests](Freelance-workflows.md) in your own daily notes. You can copy the examples straight from GitHub.
+The original Finn and Jo exercise below uses four Markdown files, two fictional clients and Obsidian’s built-in Search. No community plugins or sign-up required. [Watch the 33-second walkthrough](https://youtu.be/R9itICnaDeE).
+
+**Already have a vault?** Try [three free exercises for invoices, extra requests and client updates](Freelance-workflows.md) in your own daily notes. You can copy the examples straight from GitHub.
 
 ## Try it with Finn and Jo
 
