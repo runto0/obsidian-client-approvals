@@ -1,6 +1,6 @@
-# Two freelance follow-ups to try in your existing Obsidian vault
+# Three freelance follow-ups to try in your existing Obsidian vault
 
-You can try either exercise in one daily note. No download or sign-up required. These are fictional examples. Keep real client details in your own private notes.
+You can try each exercise in one daily note. No download or sign-up required. These are fictional examples. Keep real client details in your own private notes.
 
 Open **Settings → Core plugins** and check that **Search** is on. Paste only the task lines into your daily note in Source mode. Open Search in the sidebar with **Ctrl+Shift+F** (Mac **Cmd+Shift+F**). Use a different code if you already use any of these.
 
@@ -45,6 +45,30 @@ The price and dates are examples. If the client says “Sounds good, what day ag
 ```
 
 Run the same search. The new delivery replaces the approval in the results, even across notes. If the client declines, change the open line to plain text recording that decision. Leave the original desktop task alone.
+
+## 3. What is still open for Nina?
+
+You have a poster proof for Nina and a logo deadline for Jo. Both jobs are in Tuesday’s note. Nina calls in two minutes. What do you still need from her?
+
+[Try the interactive call card](https://client-vault-practice.grownturnip10.chatgpt.site/?via=github) or copy the three lines below into a blank Obsidian note. Both options work without an email or checkout. If you downloaded the interactive example, use that note on its own to avoid duplicate results.
+
+```markdown
+- [ ] INK47 Send the poster proof to Nina
+- [ ] INK47 Get the print size from Nina
+- [ ] LOG82 Send logo options to Jo
+```
+
+1. Search for `task-todo:INK47`. You should see two poster tasks.
+2. You sent the proof on Tuesday. Add “Sent Tuesday” to the first task, then tick it. The only open item for Nina should be the print size. You can find the proof again with `task-done:INK47`.
+3. Nina replies “A3, please.” Add that decision to the second task and tick it. Run the first search again. It should be empty. Try `task-todo:LOG82` to check that Jo’s task is still open.
+
+**A message to send after step 2**
+
+> Hi Nina, I sent the proof on Tuesday. Can you confirm the print size before I prepare the final file?
+
+**Reuse the pattern**
+
+> Hi [name], I sent [deliverable] on [day]. Can you confirm [decision] before I [next action]?
 
 ## Keep the search on a client page
 
